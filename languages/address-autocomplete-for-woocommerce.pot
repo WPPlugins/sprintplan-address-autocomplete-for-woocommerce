@@ -1,0 +1,472 @@
+# Copyright (C) 2026 WPSprintPlan
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Sprintplan Address Autocomplete for WooCommerce 1.0.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/address-autocomplete-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-04T05:15:12+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: address-autocomplete-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: sprintplan-address-autocomplete-for-woocommerce.php
+#: includes/class-privacy.php:126
+#: includes/class-settings.php:87
+msgid "Sprintplan Address Autocomplete for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: sprintplan-address-autocomplete-for-woocommerce.php
+msgid "Sprintplan Google Places address autocomplete for WooCommerce checkout."
+msgstr ""
+
+#. Author of the plugin
+#: sprintplan-address-autocomplete-for-woocommerce.php
+msgid "WPSprintPlan"
+msgstr ""
+
+#. Author URI of the plugin
+#: sprintplan-address-autocomplete-for-woocommerce.php
+msgid "https://profiles.wordpress.org/wpsprintplan/"
+msgstr ""
+
+#: includes/class-google-places-provider.php:22
+msgid "Google Places"
+msgstr ""
+
+#: includes/class-google-places-provider.php:24
+#: includes/class-google-places.php:251
+msgid "Powered by Google"
+msgstr ""
+
+#: includes/class-google-places.php:189
+msgid "Allow Google address suggestions"
+msgstr ""
+
+#: includes/class-google-places.php:193
+msgid "If you opt in, address text you enter is sent to Google Places for suggestions."
+msgstr ""
+
+#: includes/class-google-places.php:197
+msgid "Google returns address details for the suggestion you select."
+msgstr ""
+
+#: includes/class-google-places.php:201
+msgid "Uncheck this box at any time to stop further requests."
+msgstr ""
+
+#: includes/class-google-places.php:205
+msgid "Manual address entry remains available."
+msgstr ""
+
+#: includes/class-google-places.php:209
+#: includes/class-privacy.php:106
+msgid "Google Privacy Policy"
+msgstr ""
+
+#: includes/class-google-places.php:213
+#: includes/class-privacy.php:104
+msgid "Google Maps Platform Terms"
+msgstr ""
+
+#: includes/class-google-places.php:217
+msgid "Google Places library is unavailable."
+msgstr ""
+
+#: includes/class-google-places.php:221
+msgid "Google Places could not be loaded."
+msgstr ""
+
+#: includes/class-google-places.php:225
+msgid "Address coordinates could not be attached to checkout."
+msgstr ""
+
+#. translators: 1: current checkout country code, 2: comma-separated allowed country codes.
+#: includes/class-google-places.php:230
+#, php-format
+msgid "Address suggestions are not available in checkout country %1$s. Allowed countries: %2$s."
+msgstr ""
+
+#: includes/class-google-places.php:234
+msgid "(none)"
+msgstr ""
+
+#. translators: %s: comma-separated allowed country codes.
+#: includes/class-google-places.php:239
+#, php-format
+msgid "No Google Places suggestions matched the allowed countries: %s."
+msgstr ""
+
+#: includes/class-google-places.php:243
+msgid "The selected address is no longer available."
+msgstr ""
+
+#: includes/class-google-places.php:247
+msgid "Google address suggestions are no longer enabled for this address."
+msgstr ""
+
+#. translators: %1$s: address type, either billing or shipping.
+#: includes/class-google-places.php:256
+#, php-format
+msgid "Address selection failed for %1$s. Manual entry remains available."
+msgstr ""
+
+#. translators: %1$s: address type, either billing or shipping.
+#: includes/class-google-places.php:261
+#, php-format
+msgid "Address suggestions failed for %1$s. Manual entry remains available."
+msgstr ""
+
+#: includes/class-google-places.php:265
+msgid "The secure verification endpoint is unavailable. Reload settings and try again."
+msgstr ""
+
+#: includes/class-google-places.php:269
+msgid "WordPress could not record the verification status."
+msgstr ""
+
+#: includes/class-google-places.php:273
+msgid "Google Maps is already loaded on this page. Reload settings before testing another key."
+msgstr ""
+
+#: includes/class-google-places.php:277
+msgid "Timed out loading Google Maps. Check the key, enabled APIs, network, and referrer restrictions."
+msgstr ""
+
+#: includes/class-google-places.php:281
+msgid "Google Maps loaded without the expected maps namespace."
+msgstr ""
+
+#: includes/class-google-places.php:285
+msgid "Google Maps could not be loaded. Check the key, API access, network, and referrer restrictions."
+msgstr ""
+
+#: includes/class-google-places.php:289
+msgid "Google did not return an error message. Check the browser console and Google Cloud configuration."
+msgstr ""
+
+#: includes/class-google-places.php:293
+msgid "API key status: Unsaved key entered. Test and save it to record its status."
+msgstr ""
+
+#: includes/class-google-places.php:297
+#: includes/class-settings.php:745
+msgid "API key status: Not added."
+msgstr ""
+
+#: includes/class-google-places.php:301
+msgid "This page has already tested a key. Reload settings before testing another key."
+msgstr ""
+
+#: includes/class-google-places.php:305
+msgid "Enter a Google API key before testing."
+msgstr ""
+
+#: includes/class-google-places.php:309
+msgid "Enter the saved API key to test it. Saved keys are not displayed in this field."
+msgstr ""
+
+#: includes/class-google-places.php:313
+msgid "Testing Maps JavaScript API and Places Autocomplete (New)..."
+msgstr ""
+
+#: includes/class-google-places.php:317
+msgid "Google Maps loaded, but the Places library loader is unavailable."
+msgstr ""
+
+#: includes/class-google-places.php:321
+msgid "Places API (New) autocomplete is unavailable for this key."
+msgstr ""
+
+#: includes/class-google-places.php:325
+msgid "Google Places returned an invalid autocomplete response."
+msgstr ""
+
+#: includes/class-google-places.php:329
+msgid "Google Places accepted the request but returned no suggestions for the test address."
+msgstr ""
+
+#. translators: %s: error message returned while preparing the verification status.
+#: includes/class-google-places.php:334
+#, php-format
+msgid "The API test passed, but WordPress could not prepare the saved status: %s"
+msgstr ""
+
+#: includes/class-google-places.php:338
+msgid "API key status: Verified successfully. Save settings to keep this status."
+msgstr ""
+
+#: includes/class-google-places.php:342
+msgid "API key status: Verified in this test, but the result could not be saved."
+msgstr ""
+
+#. translators: 1: number of Places suggestions, 2: instruction to save settings.
+#: includes/class-google-places.php:347
+#, php-format
+msgid "Google Places connection succeeded. Autocomplete returned %1$d suggestion(s).%2$s"
+msgstr ""
+
+#: includes/class-google-places.php:351
+msgid "Save settings to store the verified status."
+msgstr ""
+
+#. translators: %s: error message returned while saving verification status.
+#: includes/class-google-places.php:356
+#, php-format
+msgid "Verification status could not be saved: %s"
+msgstr ""
+
+#: includes/class-google-places.php:360
+msgid "API key status: Google APIs are unavailable or the key is invalid. Save settings to keep this status."
+msgstr ""
+
+#. translators: 1: Google API error message, 2: status save error details.
+#: includes/class-google-places.php:365
+#, php-format
+msgid "Google Places failed: %1$s Check the key, API access, billing, network, and referrer restrictions.%2$s"
+msgstr ""
+
+#: includes/class-plugin.php:76
+msgid "Sprintplan Address Autocomplete for WooCommerce requires WooCommerce to be installed and active."
+msgstr ""
+
+#: includes/class-privacy.php:35
+msgid "Billing address latitude"
+msgstr ""
+
+#: includes/class-privacy.php:36
+msgid "Billing address longitude"
+msgstr ""
+
+#: includes/class-privacy.php:37
+msgid "Shipping address latitude"
+msgstr ""
+
+#: includes/class-privacy.php:38
+msgid "Shipping address longitude"
+msgstr ""
+
+#: includes/class-privacy.php:83
+msgid "With checkout autocomplete consent, address text is sent to Google Places for suggestions."
+msgstr ""
+
+#: includes/class-privacy.php:87
+msgid "Google Maps JavaScript and Places load from Google."
+msgstr ""
+
+#: includes/class-privacy.php:91
+msgid "Google returns selected address details and coordinates to the browser."
+msgstr ""
+
+#: includes/class-privacy.php:95
+msgid "Unchecking consent stops new requests; it cannot retract data already sent."
+msgstr ""
+
+#: includes/class-privacy.php:99
+msgid "Google processes this information under its own terms and privacy policy:"
+msgstr ""
+
+#: includes/class-privacy.php:107
+msgid "Selected coordinates are stored as private order metadata when checkout matches the selected address."
+msgstr ""
+
+#: includes/class-privacy.php:111
+msgid "Coordinates are included in personal data exports and removed from orders when WooCommerce erases personal data."
+msgstr ""
+
+#: includes/class-privacy.php:115
+msgid "The Google browser API key is stored in site settings and sent to customer browsers."
+msgstr ""
+
+#: includes/class-privacy.php:119
+msgid "Restrict the key by HTTP referrer and API in Google Cloud."
+msgstr ""
+
+#: includes/class-settings.php:88
+#: includes/class-settings.php:308
+msgid "Sprintplan Address Autocomplete"
+msgstr ""
+
+#: includes/class-settings.php:151
+msgid "Settings were not saved because the submitted data was invalid."
+msgstr ""
+
+#: includes/class-settings.php:167
+msgid "The selected address provider is not supported."
+msgstr ""
+
+#: includes/class-settings.php:193
+msgid "Autocomplete was disabled because a Google API key is required."
+msgstr ""
+
+#: includes/class-settings.php:223
+msgid "You do not have permission to test this API key."
+msgstr ""
+
+#: includes/class-settings.php:238
+msgid "An API key is required to record its test result."
+msgstr ""
+
+#: includes/class-settings.php:286
+msgid "You do not have permission to access these settings."
+msgstr ""
+
+#: includes/class-settings.php:305
+msgid "WooCommerce checkout"
+msgstr ""
+
+#: includes/class-settings.php:311
+msgid "Addresses done in one tap."
+msgstr ""
+
+#: includes/class-settings.php:321
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-settings.php:337
+msgid "Address provider"
+msgstr ""
+
+#: includes/class-settings.php:341
+msgid "Add your Google key from Google Cloud. Restrict it by HTTP referrer and API."
+msgstr ""
+
+#: includes/class-settings.php:351
+msgid "Provider"
+msgstr ""
+
+#: includes/class-settings.php:357
+msgid "Google Places (New)"
+msgstr ""
+
+#: includes/class-settings.php:365
+msgid "Google API key"
+msgstr ""
+
+#: includes/class-settings.php:406
+msgid "Remove the saved API key"
+msgstr ""
+
+#: includes/class-settings.php:410
+msgid "Stored in WordPress options. Restrict by HTTP referrer and API in Google Cloud."
+msgstr ""
+
+#. translators: %s: example street address sent to Google Places during an API test.
+#: includes/class-settings.php:420
+#, php-format
+msgid "Clicking Test API sends the sample address \"%s\" to Google Places to check the connection."
+msgstr ""
+
+#: includes/class-settings.php:429
+msgid "Test API"
+msgstr ""
+
+#: includes/class-settings.php:432
+msgid "Test another key"
+msgstr ""
+
+#: includes/class-settings.php:436
+msgid "Google Cloud billing and API charges are managed by you."
+msgstr ""
+
+#: includes/class-settings.php:446
+msgid "Google Cloud setup documentation"
+msgstr ""
+
+#: includes/class-settings.php:471
+msgid "Checkout fields"
+msgstr ""
+
+#: includes/class-settings.php:476
+msgid "Enable autocomplete"
+msgstr ""
+
+#: includes/class-settings.php:488
+msgid "Enable address autocomplete on checkout"
+msgstr ""
+
+#: includes/class-settings.php:496
+msgid "Address text is sent to Google Places only after consent. Available in classic checkout and Checkout Blocks."
+msgstr ""
+
+#: includes/class-settings.php:506
+msgid "Checkout addresses"
+msgstr ""
+
+#: includes/class-settings.php:517
+msgid "Billing address"
+msgstr ""
+
+#: includes/class-settings.php:527
+msgid "Shipping address"
+msgstr ""
+
+#: includes/class-settings.php:533
+msgid "Google attribution"
+msgstr ""
+
+#: includes/class-settings.php:544
+msgid "Display Google attribution on checkout"
+msgstr ""
+
+#: includes/class-settings.php:547
+msgid "Customer-facing Google attribution is hidden unless you enable this option."
+msgstr ""
+
+#: includes/class-settings.php:554
+msgid "Allowed countries"
+msgstr ""
+
+#: includes/class-settings.php:576
+msgid "Clear all countries"
+msgstr ""
+
+#: includes/class-settings.php:581
+msgid "Select up to 15 countries to restrict suggestions. Leave empty to allow all countries."
+msgstr ""
+
+#: includes/class-settings.php:591
+msgid "Uninstall"
+msgstr ""
+
+#: includes/class-settings.php:602
+msgid "Delete plugin settings when uninstalling"
+msgstr ""
+
+#: includes/class-settings.php:606
+msgid "Settings are kept by default. Existing order coordinates are retained regardless of this setting."
+msgstr ""
+
+#: includes/class-settings.php:746
+msgid "API key status: Not verified yet. Test and save the key to verify it."
+msgstr ""
+
+#: includes/class-settings.php:750
+msgid "API key status: Verified successfully."
+msgstr ""
+
+#: includes/class-settings.php:751
+msgid "API key status: Invalid or unable to access the required Google APIs."
+msgstr ""
+
+#: includes/class-settings.php:809
+msgid "Invalid country codes were removed from the allowed countries."
+msgstr ""
+
+#: includes/class-settings.php:821
+msgid "Google Places supports up to 15 allowed countries. Additional countries were omitted."
+msgstr ""
+
+#: includes/class-settings.php:853
+msgid "A value is saved. Leave this field blank to keep it."
+msgstr ""
+
+#: includes/class-settings.php:860
+msgid "No value saved."
+msgstr ""

@@ -1,0 +1,122 @@
+/*
+ * Table of contents
+ * 1. Settings layout and tokens
+ * 2. Header and cards
+ * 3. Form controls and status
+ * 4. Responsive layout
+ */
+
+.aafw-settings {
+	--aafw-background: #ecfeff;
+	--aafw-surface: #fff;
+	--aafw-ink: #164e63;
+	--aafw-accent: #0891b2;
+	--aafw-accent-alt: #d97706;
+	--aafw-success: #059669;
+	--aafw-danger: #dc2626;
+	--aafw-border: #a5f3fc;
+	max-width: 1120px;
+	color: var(--aafw-ink);
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.aafw-settings .aafw-header {
+	margin: 24px 0;
+	padding: 24px;
+	border: 1px solid var(--aafw-border);
+	border-radius: 8px;
+	background: var(--aafw-background);
+}
+
+.aafw-settings .aafw-header h1 {
+	margin: 0 0 8px;
+	color: var(--aafw-ink);
+	font-size: 28px;
+}
+
+.aafw-settings .aafw-header p:last-child {
+	margin-bottom: 0;
+}
+
+.aafw-settings .aafw-eyebrow {
+	margin: 0 0 8px;
+	color: var(--aafw-accent);
+	font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+	font-size: 12px;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+.aafw-settings .aafw-card {
+	margin: 16px 0;
+	padding: 16px 24px 24px;
+	border: 1px solid var(--aafw-border);
+	border-radius: 8px;
+	background: var(--aafw-surface);
+}
+
+.aafw-settings .aafw-card h2 {
+	color: var(--aafw-ink);
+}
+
+.aafw-settings .aafw-card .form-table th {
+	width: 220px;
+}
+
+.aafw-settings .aafw-country-select {
+	min-width: 280px;
+}
+
+.aafw-settings :focus-visible {
+	outline: 3px solid var(--aafw-accent-alt);
+	outline-offset: 2px;
+	box-shadow: none;
+}
+
+.aafw-settings .button-primary {
+	border-color: var(--aafw-accent);
+	background: var(--aafw-accent);
+}
+
+.aafw-settings .button-primary:hover,
+.aafw-settings .button-primary:focus {
+	border-color: var(--aafw-ink);
+	background: var(--aafw-ink);
+}
+
+.aafw-settings #aafw-api-test-status[data-state="success"] {
+	color: var(--aafw-success);
+}
+
+.aafw-settings #aafw-api-test-status[data-state="error"] {
+	color: var(--aafw-danger);
+}
+
+.aafw-settings #aafw-api-key-status[data-state="verified"] {
+	color: var(--aafw-success);
+	font-weight: 600;
+}
+
+.aafw-settings #aafw-api-key-status[data-state="invalid"] {
+	color: var(--aafw-danger);
+	font-weight: 600;
+}
+
+.aafw-settings #aafw-api-key-status[data-state="not_added"],
+.aafw-settings #aafw-api-key-status[data-state="not_tested"] {
+	color: #5b6472;
+}
+
+@media (max-width: 782px) {
+	.aafw-settings .aafw-card {
+		padding: 16px;
+	}
+
+	.aafw-settings .aafw-card .form-table th {
+		width: auto;
+	}
+
+	.aafw-settings .aafw-country-select {
+		max-width: 100%;
+	}
+}
